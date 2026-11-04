@@ -43,11 +43,16 @@ The main research topics cover (not limited to):
 	- Status: Open
 	
 ### Research Grants & Participation in Other Research Projects
+1. **Project XPCAM**
+	- Funded by: Universidad San Francisco de Quito, Ecuador
+	- Role: External collaborator 
+	- Budget: 3k
+	- Status: Open
+
 1. **Project SPINAM**
 	- Funded by: Italian Space Agency (ASI)
 	- Role: Project Engineer - Technical Manager
-	- Budget: ...
-	- Status: Open
+	- Status: Closed
 	
 1. **Project IT-SPIN**
 	- Funded by: Italian Ministry of University and Research (MUR)

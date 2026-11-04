@@ -393,6 +393,24 @@ a.card,
   background: #fff;
 }
 
+// Small native images (e.g. tiny die micrographs) would blur if stretched.
+.chip-shot--sm { max-width: 240px; }
+.chip-shot--md { max-width: 420px; }
+
+.chip-year {
+  display: block;
+  width: fit-content;
+  margin: 0 auto var(--space-2);
+  padding: 3px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
 .chip-title {
   font-size: var(--fs-h3);
   text-align: center;

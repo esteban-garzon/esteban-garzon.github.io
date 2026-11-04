@@ -1,36 +1,41 @@
 - authors: <span class="author-me">E. Garzón</span>, R. Speranza, C. Mosquera, M. Lanuzza
   title: "A Non-Volatile Memory Centric Architecture for Energy-Efficient Vision Transformer Networks"
-  conf: "To be presented at: IEEE International Conference on Application of Information Technologies in Engineering, Management and Science (ICAI-TEMS), Pisa, Italy, 10-13 Nov."
+  conf: "IEEE International Conference on Application of Information Technologies in Engineering, Management and Science (ICAI-TEMS), Pisa, Italy, 10-13 Nov."
+  year: 2026
+
+- authors: O. Caisaluisa, F. Seiler, LM. Procel, M. Lanuzza, A. Quotb, N. TaheriNejad, <span class="author-me">E. Garzón</span>
+  title: Reliability and Assessment of an MRAM-based Non-Volatile Precharge-Free Ternary CAM for Real-Time Edge Inference (BEST PAPER AWARD)
+  conf: "IEEE Cross-Disciplinary Conference on Memory-Centric Computing (CCMCC), Lyon, France, 28-31 Oct."
   year: 2026
 
 - authors: C. Mosquera, <span class="author-me">E. Garzón</span>, M. Lanuzza, A. Teman, L. Yavits
   title: "AM5: Bulk Logic-in-Memory Using MRAM NAND Crossbar"
-  conf: "To be presented at: IEEE Cross-Disciplinary Conference on Memory-Centric Computing (CCMCC), Lyon, France, 28-31 Oct."
+  conf: "IEEE Cross-Disciplinary Conference on Memory-Centric Computing (CCMCC), Lyon, France, 28-31 Oct."
   year: 2026
 
 - authors: <span class="author-me">E. Garzón</span>
-  title: "STT-MRAM-based Content-Addressable Memory for In-Memory and Neuromorphic Computing"
+  title: "STT-MRAM-based Content-Addressable Memory for In-Memory and Neuromorphic Computing (YOUNG RESEARCH AWARD FINALIST)"
   conf: "IEEE Trends in Magnetism Conference (TMAG), Milan, Italy, 07-11 Sep."
   year: 2026
 
 - authors: Y. Harary, A. Sharoni, <span class="author-me">E. Garzón</span>, L. Yavits
   title: "PatBiNN: A 65nm Processing-in-CAM Based BNN Implementation for Pathogen Genome Classification"
-  conf: 2026 Design, Automation & Test in Europe Conference (DATE), Verona, Italy, 20-22 April
+  conf: "2026 Design, Automation & Test in Europe Conference (DATE), Verona, Italy, 20-22 April"
   year: 2026
 
 - authors: <span class="author-me">E. Garzón</span>, C. Mosquera, M. Lanuzza
   title: "IMAP: In-MRAM Associative Processor with reliable bit-serial massively-parallel arithmetic operations (INVITED)"
-  conf: Spintronics and Nanomagnetism Conference - SPIE Photonics Europe, Strasbourg, France, 12-16 April
+  conf: "Spintronics and Nanomagnetism Conference - SPIE Photonics Europe, Strasbourg, France, 12-16 April"
   year: 2026
 
 - authors: <span class="author-me">E. Garzón</span>
   title: "Hardware Accelerators For A Sustainable AI Future"
-  conf: IEEE International Conference on Application of Information Technologies in Engineering, Management and Science (ICAI-TEMS), Rende, Italy, 11-14 Nov.
+  conf: "IEEE International Conference on Application of Information Technologies in Engineering, Management and Science (ICAI-TEMS), Rende, Italy, 11-14 Nov."
   year: 2025
 
 - authors: <span class="author-me">E. Garzón</span>
   title: "ISPA: In-Situ Processing within Associative Processor for Energy-Efficient Computations"
-  conf: IEEE Cross-Disciplinary Conference on Memory-Centric Computing (CCMCC), Dresden, Germany, 08-10 Oct.
+  conf: "IEEE Cross-Disciplinary Conference on Memory-Centric Computing (CCMCC), Dresden, Germany, 08-10 Oct."
   year: 2025
 
 - authors: A. Bedoya, B. Zambrano, R. Taco, LM. Prócel, M. Lanuzza, <span class="author-me">E. Garzón</span>

@@ -170,7 +170,21 @@ toc:
 ######################################################################   -->
 <h2 class="section-heading" id="tapeouts">Tapeouts</h2>
 
-... working on it... :)
+<div class="chip-card">
+  <img src="{{ site.url }}{{ site.baseurl }}/images/chipspic/layout-chip-xpcam.png" class="chip-shot chip-shot--md" alt="Layout of the first PIMAT test chip in 130nm CMOS" loading="lazy" />
+
+  <span class="chip-year">Tapeout · 2026</span>
+  <h4 class="chip-title">First PIMAT Test Chip in 130nm</h4>
+  <ul>
+    <li>Developed within the PIMAT project</li>
+    <li>Joint collaboration with <a href="https://www.usfq.edu.ec/" target="_blank">Universidad San Francisco de Quito (USFQ)</a>, Ecuador</li>
+    <li><strong>Technology:</strong> 130nm CMOS</li>
+    <li>
+      <strong>Description:</strong> This is the first chip of the PIMAT project. The picture above shows the chip layout; the die micrograph will be added once the fabricated chips are available.
+      Special recognition goes to the undergraduate students of the Ecuadorian team at USFQ for their great effort in this chip.
+    </li>
+  </ul>
+</div>
 
 
 <!-- ###################################################################### 

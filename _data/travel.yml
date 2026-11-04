@@ -19,6 +19,18 @@
 # =============================================================================
 
 # ---------------------------------------------------------------- Italy ------
+- city: Torino
+  country: Italy
+  iso: ITA
+  lat: 45.0703
+  lon: 7.6869
+  visits:
+    - year: 2026
+      kind: conference
+      event: IEEE International Symposium on Integrated Circuits and Systems (ISICAS)
+      when: Dec 2026
+      status: in-person
+
 - city: Milan
   country: Italy
   iso: ITA
@@ -29,7 +41,7 @@
       kind: conference
       event: IEEE Trends in Magnetism Conference (TMAG)
       when: Sep 2026
-      status: upcoming
+      status: in-person
 
 - city: Verona
   country: Italy
@@ -73,6 +85,11 @@
   lat: 43.7228
   lon: 10.4017
   visits:
+    - year: 2026
+      kind: conference
+      event: IEEE Int. Conf. on Application of Information Technologies in Engineering, Management and Science (ICAI-TEMS)
+      when: Nov 2026
+      status: in-person
     - year: 2024
       kind: visiting
       event: Visiting researcher, Dept. of Information Engineering, University of Pisa
@@ -198,6 +215,18 @@
       status: virtual
 
 # --------------------------------------------------------------- France ------
+- city: Lyon
+  country: France
+  iso: FRA
+  lat: 45.7640
+  lon: 4.8357
+  visits:
+    - year: 2026
+      kind: conference
+      event: IEEE Cross-Disciplinary Conference on Memory-Centric Computing (CCMCC) - 2 talks, Best Paper Award
+      when: Oct 2026
+      status: in-person
+
 - city: Strasbourg
   country: France
   iso: FRA
