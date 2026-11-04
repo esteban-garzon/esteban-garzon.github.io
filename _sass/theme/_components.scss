@@ -394,8 +394,8 @@ a.card,
 }
 
 // Small native images (e.g. tiny die micrographs) would blur if stretched.
-.chip-shot--sm { max-width: 240px; }
-.chip-shot--md { max-width: 420px; }
+.chip-shot--sm { max-width: 120px; }
+.chip-shot--md { max-width: 210px; }
 
 .chip-year {
   display: block;

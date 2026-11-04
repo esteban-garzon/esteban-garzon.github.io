@@ -15,6 +15,7 @@ full_width: true
   {% if publi.type_B %}{% assign B_count = B_count | plus: 1 %}{% endif %}
 {% endfor %}
 {% assign award_count = site.data.awards | size %}
+{% assign talk_count = site.data.conference_talks | size | plus: site.data.invited_talks.size %}
 
 <!-- ============================ HERO ============================ -->
 <section class="hero">
@@ -67,7 +68,14 @@ full_width: true
       <span class="stat-tile__label">Conference Papers</span>
     </li>
     <li class="stat-tile">
-      <span class="stat-tile__value">3</span>
+      <span class="stat-tile__value">{{ talk_count }}</span>
+      <span class="stat-tile__label">Talks &amp; Seminars</span>
+    </li>
+    <li class="stat-tile">
+      {%- comment -%} One tapeout per chip card on /tapeouts/. {%- endcomment -%}
+      {%- assign tapeouts_page = site.pages | where: "permalink", "/tapeouts/" | first -%}
+      {%- assign tapeout_count = tapeouts_page.content | split: 'class="chip-card"' | size | minus: 1 -%}
+      <span class="stat-tile__value">{{ tapeout_count }}</span>
       <span class="stat-tile__label">Silicon Tapeouts</span>
     </li>
     <li class="stat-tile">
