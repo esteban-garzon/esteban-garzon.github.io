@@ -1,25 +1,100 @@
 - name: (2027) Technical Program Committee Member - The Chips to Systems Conference (DAC). Track DES2B-I - In-memory and Near-memory Computing Architectures, Applications and Systems
+  year: "2027"
+  conference: "The Chips to Systems Conference (DAC)"
+  role: "Technical Program Committee (TPC) member. Track DES2B-I: In-memory and Near-memory Computing Architectures, Applications and Systems"
 - name: (2027) Design, Automation and Test in Europe Conference (DATE). Technical Program Committee (TPC) member. Track D13 - Physical analysis and design
-- name: (2027) Guest Editor of OJCAS Special Issue - 2027 IEEE International Symposium on Circuits and Systems (ISCAS)
+  year: "2027"
+  conference: "Design, Automation and Test in Europe Conference (DATE)"
+  role: "Technical Program Committee (TPC) member. Track D13: Physical analysis and design"
 - name: (2027) Reviewer - 2027 IEEE International Symposium on Circuits and Systems (ISCAS)
-- name: (2027) Serving as Doctoral Committee Member at the Department of Electronics and Communication Engineering at School of Engineering, Amrita Vishwa Vidyapeeth am, Amritapuri
-- name: (2026) Guest Editor of OJCAS Special Issue - 2026 IEEE Latin American Symposium on Circuits and Systems (LASCAS)
+  year: "2027"
+  conference: "IEEE International Symposium on Circuits and Systems (ISCAS 2027)"
+  role: "Reviewer"
+- name: (2027) Serving as Doctoral Committee Member at the Department of Electronics and Communication Engineering at School of Engineering, Amrita Vishwa Vidyapeetham, Amritapuri
+  year: "2027"
+  conference: "Department of Electronics and Communication Engineering, School of Engineering, Amrita Vishwa Vidyapeetham, Amritapuri"
+  role: "Doctoral Committee Member"
 - name: (2026) Session Chair - 2026 IEEE Cross-Disciplinary Conference on Memory-Centric Computing (IEEE CCMCC)
+  year: "2026"
+  conference: "IEEE Cross-disciplinary Conference on Memory-Centric Computing (IEEE CCMCC 2026)"
+  role: "Session Chair"
 - name: (2026) Publication Chair - 2nd IEEE Cross-Disciplinary Conference on Memory-Centric Computing (IEEE CCMCC)
+  year: "2026"
+  conference: "IEEE Cross-disciplinary Conference on Memory-Centric Computing (IEEE CCMCC 2026)"
+  role: "Publication Chair"
 - name: (2026) Technical Program Chair (TPC) - 2nd IEEE International Conference on Application of Information Technologies in Engineering, Management and Science (ICAI-TEMS)
+  year: "2026"
+  conference: "IEEE International Conference on Application of Information Technologies in Engineering, Management and Science (IEEE ICAI-TEMS 2026)"
+  role: "Technical Program Chair (TPC)"
+- name: "(2026) Publication Chair - 2nd IEEE International Conference on Application of Information Technologies in Engineering, Management and Science (ICAI-TEMS)"
+  year: "2026"
+  conference: "IEEE International Conference on Application of Information Technologies in Engineering, Management and Science (IEEE ICAI-TEMS 2026)"
+  role: "Publication Chair"
 - name: (2026) Technical Program Committee Member - The Chips to Systems Conference (DAC). Track DES2B-II - In-memory and Near-memory Computing Architectures, Applications and Systems
+  year: "2026"
+  conference: "The Chips to Systems Conference (DAC)"
+  role: "Technical Program Committee (TPC) member. Track DES2B-II: In-memory and Near-memory Computing Architectures, Applications and Systems"
 - name: (2025 - Present) VLSI Systems and Applications Technical Committee (VSA-TC) Member - IEEE Circuits and Systems Society (IEEE-CASS) <a href="https://ieee-cas.org/technical-committee/vsa/committee/vlsi-systems-and-applications-technical-committee-vsa-tc" >(link)</a>
+  year: "2025-present"
+  conference: "IEEE Circuits and Systems Society (IEEE-CASS)"
+  role: "VLSI Systems and Applications Technical Committee (VSA-TC) Member"
 - name: (2025) Technical Program Chair (TPC) - 1st IEEE International Conference on Application of Information Technologies in Engineering, Management and Science (ICAI-TEMS)
+  year: "2025"
+  conference: "IEEE International Conference on Application of Information Technologies in Engineering, Management and Science (IEEE ICAI-TEMS 2025)"
+  role: "Technical Program Chair (TPC)"
+- name: "(2025) Publication Chair - 1st IEEE International Conference on Application of Information Technologies in Engineering, Management and Science (ICAI-TEMS)"
+  year: "2025"
+  conference: "IEEE International Conference on Application of Information Technologies in Engineering, Management and Science (IEEE ICAI-TEMS 2025)"
+  role: "Publication Chair"
 - name: (2025) Session Chair - IEEE International Conference on Application of Information Technologies in Engineering, Management and Science (ICAI-TEMS)
+  year: "2025"
+  conference: "IEEE International Conference on Application of Information Technologies in Engineering, Management and Science (IEEE ICAI-TEMS 2025)"
+  role: "Session Chair"
 - name: (2025) Session Chair - 2025 IEEE Cross-Disciplinary Conference on Memory-Centric Computing (IEEE CCMCC)
+  year: "2025"
+  conference: "IEEE Cross-disciplinary Conference on Memory-Centric Computing (IEEE CCMCC 2025)"
+  role: "Session Chair"
 - name: (2025) Poster Session Chair - IEEE Conference on Advances in Magnetics (IEEE AIM)
+  year: "2025"
+  conference: "IEEE Conference on Advances in Magnetics (IEEE AIM 2025)"
+  role: "Poster Session Chair"
 - name: (2024) Technical Program Committee Member - 19th International Conference On PhD Research in Microelectronics and Electronics
-- name: (2024) Special Session Chair & Associative Editor of Special Sessions - IEEE International Conference on Nanotechnology
+  year: "2024"
+  conference: "19th International Conference on PhD Research in Microelectronics and Electronics"
+  role: "Technical Program Committee Member"
+- name: (2024) Special Session Chair & Associate Editor of Special Sessions - IEEE International Conference on Nanotechnology
+  year: "2024"
+  conference: "IEEE International Conference on Nanotechnology"
+  role: "Special Session Chair and Associate Editor of Special Sessions"
 - name: (2024) Technical Program Committee Member - IEEE Latin American Symposium on Circuits and Systems (LASCAS)
+  year: "2024"
+  conference: "IEEE Latin American Symposium on Circuits and Systems (LASCAS)"
+  role: "Technical Program Committee Member"
 - name: (2024) Technical Program Committee Member - IBERCHIP Workshop
+  year: "2024"
+  conference: "IBERCHIP Workshop"
+  role: "Technical Program Committee Member"
 - name: (2023) Chair of IBERCHIP-LA - IBERCHIP Workshop
+  year: "2023"
+  conference: "IBERCHIP Workshop"
+  role: "Chair of IBERCHIP-LA"
 - name: (2023) Nanoelectronics Track Chair - IEEE Latin American Symposium on Circuits and Systems (LASCAS)
+  year: "2023"
+  conference: "IEEE Latin American Symposium on Circuits and Systems (LASCAS)"
+  role: "Nanoelectronics Track Chair"
 - name: (2023) Technical Program Committee Member - IEEE Ecuadorian Technical Chapters Meeting (ETCM) Conference
+  year: "2023"
+  conference: "IEEE Ecuadorian Technical Chapters Meeting (ETCM) Conference"
+  role: "Technical Program Committee Member"
 - name: (2022) Technical Program Committee Member - IEEE Ecuadorian Technical Chapters Meeting (ETCM) Conference
+  year: "2022"
+  conference: "IEEE Ecuadorian Technical Chapters Meeting (ETCM) Conference"
+  role: "Technical Program Committee Member"
 - name: (2021) Technical Program Committee Member - IEEE Ecuadorian Technical Chapters Meeting (ETCM) Conference
+  year: "2021"
+  conference: "IEEE Ecuadorian Technical Chapters Meeting (ETCM) Conference"
+  role: "Technical Program Committee Member"
 - name: (2021) Technical Program Committee Member - IBERCHIP Workshop
+  year: "2021"
+  conference: "IBERCHIP Workshop"
+  role: "Technical Program Committee Member"

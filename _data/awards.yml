@@ -1,18 +1,143 @@
-- name: (31/11/2026) "Best Paper Award" at IEEE CCMCC 2026 
 - name: (15/11/2026) Included in Stanford/Elsevier World's Top 2% Scientists List 2026
+  date: "15/11/2026"
+  title: "World's Top 2% Scientists List 2026"
+  details:
+    - "Included in the Stanford University/Elsevier World's Top 2% Scientists List 2026."
+- name: (31/10/2026) "Best Paper Award" at IEEE CCMCC 2026 
+  date: "31/10/2026"
+  title: "Best Paper Award (CCMCC 2026)"
+  details:
+    - "Conference: IEEE Cross-Disciplinary Conference on Memory-Centric Computing (CCMCC 2026), Lyon, France"
+    - "Paper: Reliability and Assessment of an MRAM-based Non-Volatile Precharge-Free Ternary CAM for Real-Time Edge Inference"
 - name: (28/08/2026) "Young research award Finalist - Early Stage Researcher Award by TMAG2026-PetaSpin Association"
+  date: "28/08/2026"
+  title: "Young research award Finalist"
+  details:
+    - "Awarding institution: PetaSpin Association"
+    - "Early Stage Researcher Award (5th edition)"
 - name: (21/08/2025) "2025 USFQ Post-Graduate Alumni Award" (<a href="https://drive.google.com/file/d/10ZaF9ocdaVo0OMrVMUUBohBwMvWXMdH7/view?usp=sharing" target="_blank">link</a>)
+  date: "21/08/2025"
+  title: "2025 USFQ Post-Graduate Alumni Award"
+  details:
+    - "Awarding institution: Universidad San Francisco de Quito (USFQ)"
+    - "2025 USFQ Post-Graduate Alumni Award for outstanding achievements for alumni USFQ."
 - name: (04/05/2025) "2025 IEEE Transactions on Circuits and Systems Guillemin-Cauer Best Paper Award" (<a href="https://ieee-cas.org/paper-award/outstanding-paper-awards/ieee-transactions-circuits-and-systems-guillemin-cauer-best#recipients" target="_blank">link</a>)
+  date: "04/05/2025"
+  title: "Guillemin-Cauer Best Paper Award"
+  details:
+    - "Awarding institution: IEEE"
+    - "2025 IEEE Transactions on Circuits and Systems Guillemin-Cauer Best Paper Award."
+    - "Paper: Benjamin Zambrano, Esteban Garzon, Sebastiano Strangio, Felice Crupi, Marco Lanuzza, A 0.05 mm2, 350 mV, 14 nW Fully-Integrated Temperature Sensor in 180 nm CMOS, IEEE TCAS-II, vol. 69, no. 3, pp. 749-753. DOI: 10.1109/TCSII.2021.3112812"
 - name: (14/02/2025) "Seal of Excellence" for MSCA-PF-2024 Proposal - overall score 87% (<a href="https://drive.google.com/file/d/1Lv-GBnI7eEtBPQXhsSBKKgNCdU7VqlQB/view?usp=sharing" target="_blank">link</a>) 
+  date: "14/02/2025"
+  title: "Seal of Excellence for 2024 MSCA Global Fellowship Proposal"
+  details:
+    - "Awarding institution: European Commission"
+    - "Overall score: 87/100"
+    - "Awarded to proposals above quality threshold (>=85/100) not funded due to budget limits."
 - name: (07/02/2025) Article (<a href="https://doi.org/10.3390/nano15010009" target="_blank">link</a>) selected as "Editor’s Choice Paper" 
+  date: "07/02/2025"
+  title: "Editor's Choice Paper"
+  details:
+    - "Journal: Nanomaterials (MDPI)"
+    - "Paper: Cryo-SIMPLY: A Reliable STT-MRAM Based Smart Material Implication Architecture For In-Memory Computing. DOI: 10.3390/nano15010009"
 - name: (17/10/2024) Included in Stanford/Elsevier World's Top 2% Scientists List 2024 (<a href="https://drive.google.com/file/d/13RJFHETR7hd5PREFaY_upW_cwjL-f-Jf/view?usp=sharing" target="_blank">link</a>; Local news link <a href="https://www.unical.it/contents/news/view/14727-unical-ai-vertici-della-ricerca-internazionale-74-docenti-nel-ranking-della-stanford-university/" target="_blank">here</a>)
+  date: "17/10/2024"
+  title: "World's Top 2% Scientists List 2024"
+  details:
+    - "Included in the Stanford University/Elsevier World's Top 2% Scientists List 2024."
 - name: (09/09/2024) Awarded Adjunct Professor Distinction at the Universidad San Francisco de Quito (USFQ), Quito, Ecuador 
+  date: "09/09/2024"
+  title: "Adjunct Professor Distinction"
+  details:
+    - "College of Sciences and Engineering, Universidad San Francisco de Quito, Quito, Ecuador"
 - name: (26/07/2024) Most popular paper in IEEE Xplore (<a href="https://drive.google.com/file/d/15W3xu2333i_9we8xS_0q5jQ2IONcoWRt/view?usp=sharing" target="_blank">link</a>)
+  date: "26/07/2024"
+  title: "Most Popular Paper in IEEE Xplore"
+  details:
+    - "Recognition by IEEE Journal on Emerging and Selected Topics in Circuits and Systems."
+    - "Paper: AM4: MRAM crossbar-based CAM/TCAM/ACAM/AP for in-memory computing, IEEE JETCAS 2023. DOI: 10.1109/JETCAS.2023.3243222"
 - name: (09/07/2024) National Scientific Habilitation (ASN) for Associate Professor of Electronics (Sector 09/E3) in Italian Universities. Valid from 09/07/2024 to 09/07/2036. (<a href="https://drive.google.com/file/d/1LvbHTGdcKEkcDtLavDBmnK_lc8JbJLHn/view?usp=sharing" target="_blank">link</a>)
+  date: "09/07/2024"
+  title: "Qualification as Associate Professor of Electronics"
+  details:
+    - "Awarding institution: Ministry of Education, Universities and Research (MUR), Italy"
+    - "Qualification period: 09/07/2024 to 09/07/2036"
+    - "Academic recruitment field: 09/E3"
 - name: (11/04/2024) "Seal of Excellence" for MSCA-PF-2023 Proposal - overall score 92% (<a href="https://drive.google.com/file/d/1_wDfZOG0H0PlbiTKMzHzMBwXBGoSen2b/view?usp=sharing" target="_blank">link</a>)
+  date: "11/04/2024"
+  title: "Seal of Excellence for 2023 MSCA Global Fellowship Proposal"
+  details:
+    - "Awarding institution: European Commission"
+    - "Overall score: 92/100"
+    - "Awarded to proposals above quality threshold (>=85/100) not funded due to budget limits."
 - name: (01/02/2024) IEEE Senior Member (<a href="https://drive.google.com/file/d/1_gqwcFAFIknQ7aNfal8_eTv2S0Vo2C8Z/view?usp=sharing" target="_blank">link</a>) 
+  date: "01/02/2024"
+  title: "IEEE Senior Member Grade"
+  details:
+    - "Awarding institution: IEEE"
+    - "Granted for significant contributions to the profession."
+- name: "(02/08/2023) Article (<a href=\"https://doi.org/10.1063/5.0166164\" target=\"_blank\">link</a>) selected as \"Featured Article\" in Applied Physics Letters"
+  date: "02/08/2023"
+  title: "Featured Article"
+  details:
+    - "Journal: Applied Physics Letters"
+    - "Paper: Voltage-controlled magnetic anisotropy based physical unclonable function. DOI: 10.1063/5.0166164"
 - name: (29/06/2023) "Honorary Mention" in IEEE MICRO Top Picks (<a href="https://drive.google.com/file/d/1_UL1TlLJqhCaEs78npI_2SoAcUetzRNN/view?usp=sharing" target="_blank">link</a>)
+  date: "29/06/2023"
+  title: "Honorary Mention in IEEE Micro Top Picks 2022"
+  details:
+    - "Selected paper: EDAM: Edit Distance tolerant Approximate Matching content addressable memory (ISCA 2022). DOI: 10.1109/MM.2023.3278069"
 - name: (07/02/2023) "Excellence Fellowship Program for International Postdoctoral Researchers" - Declined
+  date: "07/02/2023"
+  title: "Excellence Fellowship Program for International Postdoctoral Researchers"
+  details:
+    - "Status: Declined"
+    - "Awarding institutions: Israel Academy of Sciences and Humanities (IASH) and Council for Higher Education (CHE)."
+- name: "(02/2023) \"Best Paper Award\" at IEEE LASCAS 2023 (<a href=\"https://doi.org/10.1109/TCSII.2023.3240474\" target=\"_blank\">link</a>)"
+  date: "02/2023"
+  title: "Best Paper Award (LASCAS 2023)"
+  details:
+    - "Conference: IEEE LASCAS 2023"
+    - "Paper: Efficiency of Double-barrier Magnetic Tunnel Junction-based Digital eNVM Array for Neuro-Inspired Computing. DOI: 10.1109/TCSII.2023.3240474"
 - name: (20/01/2022) IEEE Circuits and Systems Pre-Doctoral Grant (<a href="https://drive.google.com/file/d/1qITKUoXF8ktlxUEAMW85RsGG0jpiSOJ3/view?usp=sharing" target="_blank">link</a>) 
+  date: "20/01/2022"
+  title: "IEEE Circuits and Systems Society Grant"
+  details:
+    - "Awarding institution: IEEE CASS"
+    - "Winner of the 2021 IEEE CASS Pre-Doctoral Grant (mobility grant for PhD students)."
+- name: "(10/2021) Semifinalist - Student Research Competition at the 54th International Symposium on Microarchitecture (MICRO)"
+  date: "10/2021"
+  title: "Semifinalist - Student Research Competition"
+  details:
+    - "Awarding institution: 54th International Symposium on Microarchitecture"
+    - "Related work: EDCAM: Edit Distance Tolerant Content-Addressable Memory"
+- name: "(01/04/2021) Article (<a href=\"https://doi.org/10.1016/j.sse.2021.108090\" target=\"_blank\">link</a>) selected as \"Top-Ranked Paper\" and invited for an extended version in Solid-State Electronics"
+  date: "01/04/2021"
+  title: "Selected Top-Ranked Paper"
+  details:
+    - "Selected paper: Relaxing Non-Volatility for Energy-Efficient DMTJ Based Cryogenic STT-MRAM, Solid-State Electronics, 2021. DOI: 10.1016/j.sse.2021.108090"
+    - "Extended invited version: Adjusting Thermal Stability in Double-Barrier MTJ for Energy Improvement in Cryogenic STT-MRAMs, Solid-State Electronics, 2022. DOI: 10.1016/j.sse.2022.108315"
+- name: "(11/2019) \"Invited Article\" at IEEE ASICON 2019 (<a href=\"https://doi.org/10.1109/ASICON47005.2019.8983643\" target=\"_blank\">link</a>)"
+  date: "11/2019"
+  title: "Invited Article"
+  details:
+    - "Evaluating the Energy Efficiency of STT-MRAMs Based on Perpendicular MTJs with Double Reference Layers, ASICON 2019. DOI: 10.1109/ASICON47005.2019.8983643"
 - name: (18/07/2019) Ph.D. Sandwich Program (<a href="https://drive.google.com/file/d/1q8D597TxtcgRJf9MZy8TW3QR472HTDQh/view?usp=sharing" target="_blank">link</a>)
+  date: "18/07/2019"
+  title: "Ph.D. Sandwich Program Award"
+  details:
+    - "Awarding institution: Israel Council for Higher Education"
+    - "One-year research fellowship at Bar-Ilan University (Oct. 2019-Sep. 2020)."
+- name: "(07/2019) Article (<a href=\"https://doi.org/10.1109/SMACD.2019.8795223\" target=\"_blank\">link</a>) selected as \"Top-Ranked Paper\" at SMACD 2019 and invited for an extended version in Integration, the VLSI Journal"
+  date: "07/2019"
+  title: "Selected Top-Ranked Paper"
+  details:
+    - "Selected paper: Exploiting Double-Barrier MTJs for Energy-Efficient Nanoscaled STT-MRAMs, SMACD 2019. DOI: 10.1109/SMACD.2019.8795223"
+    - "Extended invited version in Integration, The VLSI Journal, 2020. DOI: 10.1016/j.vlsi.2020.01.002"
 - name: (07/2016) Excellence scholarship by the Master program of the Institute of Micro and Nanoelectronics
+  date: "07/2016"
+  title: "M.Sc. Scholarship"
+  details:
+    - "Awarding institution: Universidad San Francisco de Quito (USFQ)"
+    - "Excellence scholarship from the M.Sc. program of the Institute of Micro and Nanoelectronics."
