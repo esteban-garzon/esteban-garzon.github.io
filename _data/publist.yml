@@ -48,6 +48,8 @@
   doi: 10.1109/OJCAS.2026.3719819
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q2"
+  impact_factor: "2.6"
   abstract: "This paper presents a nanoampere current reference designed for ultra-low-power and area-
 constrained applications. The design combines a Self-Cascode MOSFET (SCM) stage, a weak-inversion
 β-multiplier, and two body-bias generators (BBGs). This architecture ensures effective temperature
@@ -110,6 +112,8 @@ has a negligible impact on classification performance."
   doi: 10.1109/JETCAS.2026.3689530
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "3.6"
   abstract: "Application domains, such as machine learning and
 big data analytics, impose significant computational challenges
 to contemporary Von Neumann architectures. To address this
@@ -180,6 +184,8 @@ as a potential IMC architecture for future memory-centric computing systems."
   doi: 10.1016/j.sysarc.2026.103726 
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "4.1"
   abstract: "Sparse General matrix multiplication (SpGEMM) is a fundamental kernel in many scientific and engineering fields, including Generative AI.
 However,  its intrinsic computation complexity presents substantial challenges, making efficient hardware implementation particularly difficult.
 This paper proposes SPARCAM, a novel SpGEMM accelerator, developed and optimized for very energy-efficient Generative AI edge applications. 
@@ -202,6 +208,8 @@ higher energy efficiency (over CPU) compared with state-of-the-art SpGEMM accele
   doi: 10.1016/j.sysarc.2026.103710 
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "4.1"
   abstract: "Processing using memory (PuM) leverages analog properties of memory infrastructure to implement logic and arithmetic operations.
 Commodity Off-The-Shelf (COTS) DRAM is particularly attractive for PuM because it requires no device modification,
 thereby preserving the ubiquity, availability, and cost advantages of modern DRAM while enabling massive column-level parallelism.
@@ -224,6 +232,8 @@ matching relatively short (<32 DNA bases) ambiguous and erroneous k-mers."
   doi: 10.1038/s41598-026-36497-z 
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "3.9"
   abstract: "Acute graft-versus-host (GVHD) is a deadly disease that can be treated through
 fecal microbiota transplantation. However, such treatment is often followed by
 life-threatening bloodstream infections (BSI). Rapid detection of BSI-causing
@@ -251,6 +261,7 @@ privacy-preserving, easy-to-operate, and energy-efficient pathogen classificatio
   doi: 10.1016/j.sysarc.2026.103702
   #arxiv: XXXX.13080
   type_J: journal
+  impact_factor: "4.1"
   abstract: "We propose GenMClass, a genome classification system-on-chip (SoC) implementing two different classification approaches and comprising two separate classification engines: a DNN accelerator GenDNN, that classifies DNA reads converted to images using a classification neural network, and a similarity search-capable Error Tolerant Content Addressable Memory ETCAM, that classifies
 genomes by k-mer matching. Classification operations are controlled by an embedded RISCV processor. GenMClass classification
 platform was designed and manufactured in a commercial 65nm process. We conduct a comparative analysis of ETCAM and
@@ -296,6 +307,8 @@ and energy efficiency of 237TOPs/s/W with silicon area of
   doi: 10.1109/TCSI.2025.3631753
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "5.2"
   abstract: "Content-addressable memories (CAMs) are a class of associative memories known for their capability to perform massively parallel comparisons between an input query pattern and the entire memory content. In the past decade, the increasing demand for high-performance and energy-efficient computing systems has generated significant interest in non-volatile CAMs (NV-CAMs) based on emerging non-volatile memory devices. In this work, we propose a novel non-volatile, precharge-free CAM (NV-PCAM) scheme based on double-barrier magnetic tunnel junctions (DMTJs). When compared to its counterparts, NV-PCAM presents competitive figures of merit in terms of area, speed, and energy efficiency, while also ensuring low search error rates. We also provide a complete class of voltage-divider-based NV-CAM cells for benchmark comparison. All schemes are designed and laid out using a 65 nm process and evaluated under Monte Carlo and process-voltage-temperature (PVT) simulations. Through Monte Carlo simulations, the proposed NV-PCAM demonstrates up to 81% and 85% lower search energy than NV-NOR and NV-NAND, respectively, as well as a 61% and 16% improvement in terms of search delay with a compact cell area footprint."
   project: "PIMAT"
 
@@ -322,6 +335,8 @@ and energy efficiency of 237TOPs/s/W with silicon area of
   doi: 10.3390/jlpea15030053
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q2"
+  impact_factor: "1.8"
   abstract: " This paper introduces a physical unclonable function (PUF) based on a differential array of
 minimum-sized PMOS devices. Each response bit is obtained by comparing the two analog outputs of
 the differential array through a dynamic comparator with a trimmable offset. This latter is effectively
@@ -342,6 +357,8 @@ of 3.5% is reduced to 9.73x10-4 after stabilization, consuming only 1.37 pJ per 
   arxiv: arXiv:2503.13015
   #techrxiv: 10.36227/techrxiv.175355476.61078156/v1
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "15.7"
   abstract: "Probabilistic computing with p-bits is emerging as a computational paradigm for machine learning
 and for facing combinatorial optimization problems (COPs) with the so-called probabilistic Ising
 machines (PIMs). From a hardware point of view, the key elements that characterize a PIM are the
@@ -401,6 +418,8 @@ of reliable and scalable PIMs."
   doi: 10.3390/jlpea15020035
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q2"
+  impact_factor: "1.8"
   abstract: "Dynamic comparators play an important role in electronic systems, requiring high accuracy, low power consumption, and minimal offset voltage. This work proposes an accurate and low-complexity offset calibration design based on a capacitive load approach. It was designed using a 65nm CMOS technology and comprehensively evaluated under Monte Carlo simulations and PVT variations. The proposed scheme was built using MIM capacitors and transistor-based capacitors, and includes Verilog-based calibration algorithms. The proposed offset calibration is benchmarked, in terms of precision, calibration time, energy consumption, delay, and area, against prior calibration techniques: current injection via gate biasing by a charge pump circuit, and current injection via parallel transistors. The evaluation of the offset calibration schemes relies on Analog/Mixed-Signal (AMS) simulations, ensuring accurate evaluation of digital and analog domains. The charge pump method achieved the best Energy-Delay Product (EDP) at the cost of lower long-term accuracy, mainly because of its capacitor leakage. The proposed scheme demonstrated superior performance in offset reduction, achieving a 1-sigma offset of 0.223mV, while maintaining precise calibration. Among the calibration algorithms, the window algorithm performs better than the accelerated calibration.
   This is mainly because the window algorithm considers noise-induced output oscillations, ensuring consistent calibration across all designs. 
   This work provides insights into the trade-offs between energy, precision, and area in dynamic comparator designs, offering strategies to enhance offset calibration."
@@ -417,6 +436,8 @@ of reliable and scalable PIMs."
   doi: 10.1109/TETC.2025.3563201
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "5.1"
   abstract: "We present CAM4, a novel embedded dynamic
   storage-based similarity search content addressable memory.
   CAM4 is designated for in-memory computational genomics
@@ -532,6 +553,8 @@ of reliable and scalable PIMs."
   doi: 10.1109/JSSC.2025.3529715
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "4.6"
   abstract: "The growing need for approximate matching in
 data-intensive applications, such as data analytics, machine
 learning, deep learning, and computational genomics has driven
@@ -563,6 +586,8 @@ across a range of HDs."
   doi: 10.3390/nano15010009
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q2"
+  impact_factor: "4.4"
   abstract: "This paper presents Cryo-SIMPLY, a reliable smart material implication (SIMPLY) operating at cryogenic conditions (77K).
 The assessment considers SIMPLY schemes based on spin-transfer torque magnetic random access memory (STT-MRAM) technology with single-barrier magnetic tunnel junction (SMTJ) and double-barrier (DMTJ).
 Our study relies on a temperature-aware macrospin-based Verilog-A compact model for MTJ devices and a 65nm commercial process design kit (PDK) calibrated down to 77K under silicon measurements.
@@ -582,6 +607,8 @@ Overall, our results prove that the SIMPLY scheme at cryogenic conditions is a p
   doi: 10.1109/TVLSI.2024.3475036
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q2"
+  impact_factor: "2.8"
   abstract: "Content-addressable memory (CAM) is a specialized type of memory that facilitates massively parallel comparison of a search pattern against its entire content.
 State-of-the-art CAM solutions are either fast but power-hungry (NOR CAM) or slow while consuming less power (NAND CAM). 
 These limitations stem from the dynamic precharge operation, leading to excessive power consumption in NOR CAMs and charge-sharing issues in NAND CAMs.
@@ -602,6 +629,8 @@ This analysis confirms that PCAMs represent an optimal energy-performance design
   doi: 10.1109/TBCAS.2024.3449788
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "5.234"
   abstract: "GCOC is a genome classification system-on-chip
 (SoC) that classifies genomes by k-mer matching, an approach
 that divides a DNA query sequence into a set of short DNA
@@ -631,6 +660,8 @@ to operate and energy efficient."
   doi: 10.1109/JXCDC.2024.3450810
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q2"
+  impact_factor: "2"
   abstract: "This paper presents a monolithic 3D associative in-memory processor (M3D AP) that
 combines emerging non-volatile magnetic tunnel junction (MTJ) technology with massively parallel
 associative in-memory processing and monolithic 3D integration. The proposed architecture features two
@@ -655,6 +686,8 @@ and energy-efficient in-memory computing."
   doi: 10.1109/ACCESS.2024.3367801
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "3.7"
   abstract: "Real-time genome detection, classification and lineage assignment are critical for efficient tracking of emerging mutations and variants during viral pandemics such as Covid-19. For genomic surveillance to work effectively, each new viral genome sequence must be quickly and accurately associated with an existing viral family (lineage). ViRAL is a hardware-accelerated platform for real-time viral genome lineage assignment based on minhashing and Vision Transformer.  Minhashing is a locality sensitive hashing based technique for finding regions of similarity within sequenced genomes. Vision Transformer is a model for image classification that employs a Transformer-like architecture over patches of images. In ViRAL, such image patches are genome 
   fragments extracted from the regions of high similarity. ViRAL is especially efficient in lineage assignment of extremely low quality (or highly ambiguous) genomic data, i.e. when a large fraction of DNA bases are missing in an assembled genome. We implement ViRAL on CPU, GPU and a custom-designed hardware accelerator denoted ACMI. ViRAL assigns newly sequenced SARS-CoV-2 genomes to existing lineages with the top-1 accuracy of 94.2%. The probability of the correct assignment to be found 
     among the five most likely placements generated by ViRAL (top-5 accuracy) is 99.8%. Accelerated ViRAL outperforms the fastest state-of-the-art assignment tools by 69.4X. It also outperforms ViRAL GPU implementation by 19.5X. ViRAL strongly outperforms the state-of-the-art solutions in assigning highly-ambiguous genomes: while state-of-the-art tools fail to assign lineage to genomes with 50% ambiguity, ViRAL achieves 77.6% assignment accuracy. We make ViRAL available to the research community through GitHub."
@@ -670,6 +703,8 @@ and energy-efficient in-memory computing."
   doi: 10.1109/LSSC.2024.3362891
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "2.7"
   abstract: "Content addressable memories (CAMs) are widely used in many applications in general purpose computer microarchitecture, networking and domain-specific hardware accelerators. In addition to storing and reading data, CAMs enable simultaneous compare of query datawords with the entire memory content. Similar to SRAM and DRAM, CAMs are prone to errors and faults. While error correcting codes (ECCs) are widely used in DRAM and SRAM, they are not directly applicable in CAM: if a dataword that is supposed to match a query altered due to an error, it will falsely mismatch even if it is ECC-encoded. We propose OCCAM, an error oblivious CAM, which combines ECC and approximate search (matching) to allow tolerating a large and dynamically configurable number of errors. We manufactured the OCCAM silicon prototype using 65-nm commercial process and verified its error tolerance capabilities through silicon measurements. OCCAM tolerates 11% error rate (7 bit errors in each 64-bit memory row) with 100% sensitivity and specificity."
   # corresponding author journal
 
@@ -683,6 +718,8 @@ and energy-efficient in-memory computing."
   doi: 10.1109/ACCESS.2024.3355961
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "3.7"
   abstract: "Associative access is widely used in fundamental microarchitectural components, such as caches and TLBs. However, associative (or content addressable) memories (CAMs) have been traditionally considered too large, too energy-hungry, and not scalable, and therefore, have limited use in modern computer microarchitecture. This work revisits these presumptions and proposes an energy-efficient fully-associative tag array (FASTA) architecture, based on a novel complementary CAM (CCAM) bitcell. CCAM offers a full CMOS solution for CAM, removing the need for time- and energy-consuming precharge and combining the speed of NOR CAM and low energy consumption of NAND CAM. While providing better performance and energy consumption, CCAM features a larger area compared to state-of-the-art CAM designs. We further show how FASTA can be used to construct a novel aliasing-free, energy-efficient, Very-Many-Way Associative (VMWA) cache. Circuit-level simulations using 16 nm FinFET technology show that a 128 kB FASTA-based 256-way 8-set associative cache is 28% faster and consumes 88% less energy-per-access than a same sized 8-way (256-set) SRAM based cache, while also providing aliasing-free operation. System-level evaluation performed on the Sniper simulator shows that the VMWA cache exhibits lower Misses Per Kilo Instructions (MPKI) for the majority of benchmarks. Specifically, the 256-way associative cache achieves 17.3%, 11.5%, and 1.2% lower average MPKI for L1, L2, and L3 caches, respectively, compared to a 16-way associative cache. The average IPC improvement for L1, L2, and L3 caches are 1.6%, 1.4%, and 0.2%, respectively."
   # first author
   # corresponding author journal
@@ -700,6 +737,8 @@ and energy-efficient in-memory computing."
   doi: 10.1109/JETCAS.2023.3243222
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "4.6"
   abstract: "In-memory computing seeks to minimize data movement and alleviate the memory wall by computing in-situ, in the same place that the data is located. One of the key emerging technologies that promises to enable such computing-in-memory is spin-transfer torque magnetic tunnel junction (STT-MTJ). This paper proposes AM4, a combined STT-MTJ-based Content Addressable Memory (CAM), Ternary CAM (TCAM), approximate matching (similarity search) CAM (ACAM), and in-memory Associative Processor (AP) design, inspired by the recently announced Samsung MRAM crossbar. We demonstrate and evaluate the performance and energy-efficiency of the AM4-based AP using a variety of data intensive workloads. We show that an AM4-based AP outperforms state-of-the-art solutions both in performance (with the average speedup of about 10X) and energy-efficiency (by about 60X on average)."
   # first author
   # corresponding author  journal
@@ -715,6 +754,8 @@ and energy-efficient in-memory computing."
   doi: 10.1109/ACCESS.2023.3344197
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "3.7"
   abstract: "This paper introduces SIMPLY+, an advanced Spin-Transfer Torque Magnetic Random-Access Memory (STT-MRAM)-based Logic-in-Memory (LIM) architecture that evolves from the previously proposed smart material implication (SIMPLY) logic scheme. More specifically, the latter is enhanced by incorporating additional circuitry to enhance the reliability of preliminary read operations. In this study, the proposed architecture is benchmarked against its conventional counterpart. Obtained results show a significant improvement in terms of reliability, i.e., the nominal read margin (RM) by a factor of about 3−4X and accordingly the bit error rate (BER) by more than four orders of magnitude. These improvements come at minimal cost in terms of circuit area and complexity compared to the conventional SIMPLY design. Overall, this research establishes SIMPLY+ as a promising solution for the design of reliable and energy-efficient in-memory computing architectures."
 
 
@@ -728,6 +769,8 @@ and energy-efficient in-memory computing."
   doi: 10.1063/5.0166164
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "4.0"
   abstract: "We design a spintronic physical unclonable function (PUF) based on sub-100nm voltage-controlled magnetic anisotropy hybrid magnetic tunnel junctions (VCMA-MTJs). This complementary metal-oxide-semiconductor VCMA-MTJ (CMOS/VCMA-MTJ) PUF architecture was evaluated by combining micromagnetic simulations, Verilog-A modeling, and circuit-level simulations. The PUF architecture, comprising four 16x16 columns arrays, demonstrates effective read and write operations using conventional voltage sensing that are orders of magnitudes lower than previous spintronic-based PUFs. This study proves the potential of the proposed solution in security applications based on hardware authentication."
 
 
@@ -754,6 +797,8 @@ and energy-efficient in-memory computing."
   doi: 10.1109/TCSII.2023.3286257
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "4.4"
   abstract: "The need for approximate rather than exact search arises in numerous compare-intensive applications, from networking to computational genomics. This brief presents a novel sensing approach for approximate matching content-addressable memory (CAM) designed to handle large Hamming distances (HDs) between the query pattern and stored data. The proposed matchline sensing scheme (MLSS) employs a replica mechanism and a 12-transistor positive feedback sense amplifier to effectively resolve the approximate match operation. The MLSS was integrated into a 4 kB approximate CAM array and fabricated in a 65 nm CMOS technology. With an overall area footprint of 0.0048 mm2, which includes 512 sense amplifiers and the replica mechanism, the MLSS allows a flexible and dynamic adjustment of the HD tolerance threshold via several design variables. Experimental measurements demonstrate the efficiency of our sensing scheme in tolerating very large HDs with the highest sensitivity."
   # first author
   # corresponding author journal
@@ -768,6 +813,8 @@ and energy-efficient in-memory computing."
   doi: 10.1109/ACCESS.2023.3310940
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "3.7"
   abstract: "Multi-ported memories are widely used in many applications, such as for high-speed and high-performance parallel computations. While conventional SRAM-based memory macros are limited in both flexibility (e.g., to accommodate a large number of write inputs and read outputs) and performance, standard cell-based memories are much more flexible and can be parameterized. The physical implementation approaches of the existing tools have great difficulty in dealing with these memories due to the multiplicity of wiring and misunderstanding of the regular structure of these arrays, to the point of inability to converge under certain conditions. This paper presents novel methodologies for the logical and physical implementation of many-ported standard cell memories (MPSCMs). Two methodologies are proposed to replace the standard design flow by controlling and guiding the design tools to improve power consumption, area and performance of these arrays. A commercial 65 nm CMOS technology was used to evaluate and benchmark the two design methodologies on MPSCM macros of different sizes as compared to other equivalent macros designed with standard methodologies and state-of-the-art designs. Physical implementation results show that as compared to a standard RTL approach, the implementation of a 3-write, 5-read port (3W5R) register file with the tightly-controlled methodology leads a 2X increase in placement density along with significant reductions in write power (–66%), read power (–37%) and leakage power (–80%), while also improving the access time (–6%). When considering an extreme case of a many-ported memory with 20-write and 20-read ports (20W/20R), the guided methodology leads to improvements in delay (–13%), write power (–62%), and leakage power (–51%). Both methodologies were implemented within an automation utility based on the “Salamandra” open source netlisting tool, enabling fast and easy migration to additional process nodes and standard cell libraries for generating MPSCMs with various sizes and features."
   # corresponding author journal
 
@@ -795,6 +842,8 @@ and energy-efficient in-memory computing."
   doi: 10.1109/TCSII.2023.3241163
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "4.4"
   abstract: "This brief presents an energy-efficient and high-performance XNOR-bitcount architecture exploiting the benefits of computing-in-memory (CiM) and unique properties of spin-transfer torque magnetic RAM (STT-MRAM) based on double-barrier magnetic tunnel junctions (DMTJs). Our work proposes hardware and algorithmic optimizations, benchmarked against a state-of-the-art CiM-based XNOR-bitcount design. Simulation results show that our hardware optimization reduces the storage requirement (–50%) for each XNOR-bitcount operation. The proposed algorithmic optimization improves execution time and energy consumption by about 30% (78%) and 26% (85%), respectively, for single (5 sequential) 9-bit XNOR-bitcount operations. As a case study, our solution is demonstrated for shape analysis using bit-quads."
   # corresponding author journal
 
@@ -808,6 +857,8 @@ and energy-efficient in-memory computing."
   doi: 10.1109/ACCESS.2023.3245981
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "3.7"
   abstract: "In this paper, we propose an energy-efficient, reliable, hybrid, 10-transistor/2-Double-Barrier-Magnetic-Tunnel-Junction (10T2DMTJ) non-volatile (NV) ternary content-addressable memory (TCAM) with sub-nanosecond search operation. Our cell design relies on low-energy-demanding MTJs organized in a low-complexity voltage-divider-based circuit along with a simple dynamic logic CMOS matching network, which improves the search reliability. The proposed NV-TCAM was designed in 28 nm FDSOI process and evaluated under exhaustive Monte Carlo simulations. When compared to the best previous proposed NV-TCAMs, our solution achieves lower search error rate (3.8X) and lower write and search energy (–73% and–79%, respectively), while also exhibiting smaller area footprint (–74%). Such benefits are achieved at the expense of reduced search speed."
   # first author
   # corresponding author journal
@@ -822,6 +873,8 @@ and energy-efficient in-memory computing."
   doi: 10.1109/TCSII.2023.3240474
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "4.4"
   abstract: "This brief deals with the impact of spin-transfer torque magnetic random access memory (STT-MRAM) cell based on double-barrier magnetic tunnel junction (DMTJ) on the performance of a two-layer multilayer perceptron (MLP) neural network. The DMTJ-based cell is benchmarked against the conventional single-barrier MTJ (SMTJ) counterpart by means of a comprehensive evaluation carried out through a state-of-the-art device-to-algorithm simulation framework. The benchmark is based on the MNIST handwritten dataset, Verilog-A MTJ compact models developed by our group, and 0.8 V FinFET technology. Our results point out that the use of DMTJ-based STT-MRAM cells to implement digital embedded non-volatile memory (eNVM) synaptic core allows write/read energy and latency improvements of about 53%/61% and 66%/17%, respectively, as compared to the SMTJ-based equivalent design. This is achieved by ensuring a reduced area footprint and a learning accuracy of about 91%. Such results make the DMTJ-based STT-MRAM cell a good eNVM option for neuro-inspired computing."
 
 
@@ -835,6 +888,8 @@ and energy-efficient in-memory computing."
   doi: 10.1109/TC.2023.3315829
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "3.7"
   abstract: "We propose a novel resistive edit distance-tolerant content addressable memory for computational genomics applications,
 particularly for detection and identification of pathogens of pandemic importance. Unlike state-of-the-art approximate search solutions
 that tolerate small number of replacements between the query pattern and the stored data, DIPER tolerates insertions and deletions,
@@ -882,6 +937,8 @@ DNA reads with 15% error rate, compared to state-of-the-art DNA classification t
   doi: 10.1109/ACCESS.2022.3203394
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "3.5"
   abstract: "We have designed a fully-integrated analog CMOS cognitive image sensor based on a two-layer artificial neural network and targeted to low-resolution image classification. We have used a single poly 180 nm CMOS process technology, which includes process modules for realizing the building blocks of the CMOS image sensor. Our design includes all the analog sub-circuits required to perform the cognitive sensing task, from image sensing to output classification decision. The weights of the network are stored in single-poly floating-gate memory cells, using a single transistor per analog weight. This enables the classifier to be intrinsically reconfigurable, and to be trained for various classification problems, based on low-resolution images. As a case study, the classifier capability is tested using a low-resolution version of the MNIST dataset of handwritten digits. The circuit exhibits a classification accuracy of 87.8%, that is comparable to an equivalent software implementation operating in the digital domain with floating point data precision, with an average energy consumption of 6 nJ per inference, a latency of 22.5 μs and a throughput of up to 133.3 thousand inferences per second."
 
 
@@ -895,6 +952,8 @@ DNA reads with 15% error rate, compared to state-of-the-art DNA classification t
   doi: 10.1109/ACCESS.2022.3158305
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "3.5"
   abstract: "This paper proposes a novel Hamming distance tolerant content-addressable memory (HD-CAM) for energy-efficient in-memory approximate matching applications. HD-CAM exploits NOR-type based static associative memory bitcells, where we add circuitry to enable approximate search with programmable tolerance. HD-CAM implements approximate search using matchline charge redistribution rather than its rise or fall time, frequently employed in state-of-the-art solutions. HD-CAM was designed in a 65 nm 1.2 V CMOS technology and evaluated through extensive Monte Carlo simulations. Our analysis shows that HD-CAM supports robust operation under significant process variations and changes in the design parameters, enabling a wide range of mismatch threshold (tolerable Hamming distance) levels and pattern lengths. HD-CAM was functionally evaluated for virus DNA classification, which makes HD-CAM suitable for hardware acceleration of genomic surveillance of viral outbreaks, such as Covid-19 pandemics."
   # first author
   # corresponding author journal
@@ -909,6 +968,8 @@ DNA reads with 15% error rate, compared to state-of-the-art DNA classification t
   doi: 10.1109/JSEN.2022.3171106
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "4.3"
   abstract: "This paper presents a fully-integrated CMOS temperature sensor for densely-distributed thermal monitoring in systems on chip supporting dynamic voltage and frequency scaling. The sensor front-end exploits a sub-threshold PMOS-based circuit to convert the local temperature into two biasing currents. These are then used to define two oscillation frequencies, whose ratio is proportional to absolute-temperature. Finally, the sensor back-end translates such frequency ratio into the digital temperature code. Thanks to its low-complexity architecture, the proposed design achieves a very compact footprint along with low-power consumption and high accuracy in a wide temperature range. Moreover, thanks to a simple embedded line regulation mechanism, our sensor supports voltage-scalability. The design was prototyped in a 180nm CMOS technology with a 0°C−100°C temperature detection range, a very wide supply voltage operating range from 0.6V up to 1.8V and very small silicon area occupation of just 0.021mm2 . Experimental measurements performed on 20 test chips have shown very competitive figures of merit, including a resolution of 0.24°C, an inaccuracy of ±1.4°C, a sampling rate of about 1.5kHz and an energy per conversion of 1.06nJ at 30°C."
 
 
@@ -949,6 +1010,8 @@ DNA reads with 15% error rate, compared to state-of-the-art DNA classification t
   doi: 10.3390/electronics11040632
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q2"
+  impact_factor: "2.9"
   abstract: "Miniaturization and portable devices have reshaped the electronic device landscape, emphasizing the importance of high performance while maintaining energy efficiency to ensure long battery life. FinFET and Tunnel-FET technologies have emerged as attractive alternatives to overcome the limitations of supply voltage scaling for ultra-low power applications. This work compares the performance of 10 nm FinFET- and TFET-based digital circuits from basic logic gates up to an 8k gates low-power microprocessor. When compared with their FinFET-based counterparts, the TFET-based logic gates have lower leakage power when operated below 300 mV, show higher input capacitance, and exhibit a reduced propagation delay under different fan-in and fan-out conditions. Our comparative study was extended to the synthesis of an MSP-430 microprocessor through standard cell libraries built particularly for this work. It is demonstrated that the TFET-based synthesized circuits operating at ultra-low voltages achieve a higher performance in terms of speed at the cost of increased power consumption. When the speed requirements are relaxed, the TFET-based designs are the most energy-efficient alternative. It is concluded that the TFET is an optimal solution for ultra-low voltage design."
 
 
@@ -962,6 +1025,8 @@ DNA reads with 15% error rate, compared to state-of-the-art DNA classification t
   doi: 10.1109/MM.2022.3190924
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "3.6"
   abstract: "This work presents an associative in-memory deep learning processor (AIDA) for edge devices. An associative processor is a massively parallel non-von Neumann accelerator that uses memory cells for computing; the bulk of data is never transferred outside the memory arrays for external processing. AIDA utilizes a dynamic content addressable memory for both data storage and processing, and benefits from sparsity and limited arithmetic precision, typical in modern deep neural networks. The novel in-data processing implementation designed for the AIDA accelerator achieves a speedup of 270X over an advanced central processing unit at more than three orders-of-magnitude better energy efficiency."
   # first author
   # corresponding author journal
@@ -976,6 +1041,8 @@ DNA reads with 15% error rate, compared to state-of-the-art DNA classification t
   doi: 10.1016/j.sse.2022.108315
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q3"
+  impact_factor: "1.7"
   abstract: "This paper investigates the impact of thermal stability relaxation in double-barrier magnetic tunnel junctions (DMTJs) for energy-efficient spin-transfer torque magnetic random access memories (STT-MRAMs) operating at the liquid nitrogen boiling point (77 K). Our study is carried out through a macrospin-based Verilog-A compact model of DMTJ, along with a 65 nm commercial process design kit (PDK) calibrated down to 77 K under silicon measurements. Comprehensive bitcell-level electrical characterization is used to estimate the energy/latency per operation and leakage power at the memory architecture-level. As a main result of our analysis, we show that energy-efficient small-to-large embedded memories can be obtained by significantly relaxing the non-volatility requirement of DMTJ devices at room temperature (i.e., by reducing the cross-section area), while maintaining the typical 10-years retention time at cryogenic temperatures. This makes DMTJ-based STT-MRAM operating at 77 K more energy-efficient than six-transistors static random-access memory (6T-SRAM) under both read and write accesses (−56% and −37% on average, respectively). Obtained results thus prove that DMTJ-based STT-MRAM with relaxed retention time is a promising alternative for the realization of reliable and energy-efficient embedded memories operating at cryogenic temperatures."
   # first author
   # corresponding author journal
@@ -1018,6 +1085,8 @@ DNA reads with 15% error rate, compared to state-of-the-art DNA classification t
   doi: 10.3390/electronics11010061
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q2"
+  impact_factor: "2.9"
   abstract: "The ever-growing interest in cryogenic applications has prompted the investigation for energy-efficient and high-density memory technologies that are able to operate efficiently at extremely low temperatures. This work analyzes three appealing embedded memory technologies under cooling—from room temperature (300 K) down to cryogenic levels (77 K). As the temperature goes down to 77 K, six-transistor static random-access memory (6T-SRAM) presents slight improvements for static noise margin (SNM) during hold and read operations, while suffering from lower (−16%) write SNM. Gain-cell embedded DRAM (GC-eDRAM) shows significant benefits under these conditions, with read voltage margins and data retention time improved by about 2× and 900×, respectively. Non-volatile spin-transfer torque magnetic random access memory (STT-MRAM) based on single- or double-barrier magnetic tunnel junctions (MTJs) exhibit higher read voltage sensing margins (36% and 48%, respectively), at the cost of longer write access time (1.45X and 2.1X, respectively). The above characteristics make the considered memory technologies to be attractive candidates not only for high-performance computing, but also enable the possibility to bridge the gap from room-temperature to the realm of cryogenic applications that operate down to liquid helium temperatures and below."
   # first author
   # corresponding author journal
@@ -1032,6 +1101,8 @@ DNA reads with 15% error rate, compared to state-of-the-art DNA classification t
   doi: 10.1109/TCSII.2021.3112812
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "4.4"
   abstract: "In this brief, we present a fully-integrated ring-oscillator based CMOS temperature sensor for Internet-of-Things. Our design relies on a low-complexity PMOS-based sensing circuit to convert temperature into two sub-threshold biasing currents. These are then used to define two oscillation frequencies, whose ratio increases linearly with the temperature. Change in the frequency ratio is finally translated into a digital output code. The proposed sensor was fabricated in 180-nm CMOS technology. When powered at 350 mV, it can achieve an energy/conversion of 0.46 nJ in a conversion time of 33 ms. Moreover, it exhibits a measurement resolution of 0.27°C and a resolution figure-of-merit as low as 0.034 nJ°C^2."
 
 
@@ -1046,6 +1117,8 @@ DNA reads with 15% error rate, compared to state-of-the-art DNA classification t
   doi: 10.1109/TVLSI.2021.3081043
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q1"
+  impact_factor: "2.775"
   abstract: "Operating circuits under cryogenic conditions is effective for a large spectrum of applications. However, the refrigeration requirement for the cooling of cryogenic systems introduces serious issues in terms of power dissipation. Gain-cell embedded dynamic random access memory (GC-eDRAM) is a low-area, logic-compatible embedded memory alternative to static random access memory (SRAM), which has the potential to provide ultralow-power operation under cryogenic conditions due to the lower leakages at these temperatures. In this article, we present the first comparative design exploration of GC-eDRAM under cryogenic conditions performed with transistor models characterized based on actual silicon measurements under temperatures as low as 77 K. Our study shows that the two-transistor (2T)-based GC-eDRAM configurations turn out to be the best solutions for very low-temperature operation. In particular, the 2T mixed GC-eDRAM configurations allow read sensing margin improvements (up to 99%) within the 2T-based configurations while at the same time excel in terms of data retention time (+44%) and power consumption (-27%) when compared to more complex GC-eDRAM topologies. Moreover, even better improvements in terms of area (-73%), leakage power (-97%), retention power (-76%), and energy (-66%) are observed when compared to conventional 6T-SRAM."
   # first author
   # corresponding author journal
@@ -1060,6 +1133,8 @@ DNA reads with 15% error rate, compared to state-of-the-art DNA classification t
   doi: 10.3390/electronics10091052
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q2"
+  impact_factor: "2.690"
   abstract: "This paper presents a 1024-bit self-adaptive memory address decoder based on Dual Mode Logic (DML) design style to allow working in two modes of operation (i.e., dynamic for high-performance and static for energy-saving). The main novelty of this work relies on the design of a controlling mechanism that mixes both of these modes of operation to simultaneously benefit from their inherent advantages. When performance is the primary target, the mixed operating mode is enabled, and the self-adjustment mechanism identifies at run time the logic gates that have to work in the energy-efficient mode (i.e., static mode), while those belonging to the critical path operate in the faster dynamic mode. Moreover, our address decoder can run in the fully static mode for the lowest energy consumption when speed is not a primary concern. A 65 nm CMOS technology was exploited to simulate and compare our solution with other logically equivalent dynamic and static designs. Operated in the mixed mode, the proposed circuit exhibits negligible speed reduction (8.7%) in comparison with a dynamic logic based design while presenting significantly reduced energy consumption (28%). On the contrary, further energy is saved (29%) with respect to conventional logic styles when our design runs in its energy efficient mode."
 
 
@@ -1073,6 +1148,8 @@ DNA reads with 15% error rate, compared to state-of-the-art DNA classification t
   doi: 10.1016/j.sse.2021.108090
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q2"
+  impact_factor: "1.916"
   abstract: "Spin-transfer torque magnetic random-access memory (STT-MRAM) is considered as a premiere candidate for replacing conventional six-transistors static random-access memory (6T-SRAM) in processor caches. This paper explores STT-MRAMs based on double-barrier magnetic tunnel junction with two reference layers (DMTJ), while operating at cryogenic temperatures (77 K). To deal with large dynamc energy and long latency of write operation, we suggest to significantly relax the non-volatility requirement of DMTJ devices at room temperature by reducing the cross-section area, while maintaining the typical 10-years retention time at the target operating temperature. This leads the cryogenic DMTJ-based STT-MRAM to be more energy-efficient than its 6T-SRAM counterpart under both read and write operations, while exhibiting smaller area footprint."
   # first author
   # corresponding author journal
@@ -1087,6 +1164,8 @@ DNA reads with 15% error rate, compared to state-of-the-art DNA classification t
   doi: 10.1016/j.sse.2021.108060
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q2"
+  impact_factor: "1.916"
   abstract: "Graphene Nanoribbons (GNRs) are an emerging candidate to challenge the place of current semiconductor-based technology. In this work, we extend a model for Armchair Graphene Nanoribbons Field-Effect Transistor (AGNRFET) to the high-k dielectrics realm and examine the influences of quantum capacitance on its transient phenomena. The model is coded with Verilog-A and evaluated through SPICE simulations. We have considered a comparison between the extended model with and without the influence of the quantum capacitance. Simulation results show a realistic scenario where influence of the quantum capacitance significantly impacts the transient behaviour in circuit design. This proves the proposed model to be a valuable aid for the circuit design of future graphene-based applications."
 
 
@@ -1100,6 +1179,8 @@ DNA reads with 15% error rate, compared to state-of-the-art DNA classification t
   doi: 10.1109/TMAG.2021.3073861
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q2"
+  impact_factor: "1.848"
   abstract: "This article investigates spin-transfer torque magnetic random access memories (STT-MRAMs) based on double-barrier magnetic tunnel junction (DMTJ) with two reference layers when operating at cryogenic temperatures. Our study is based on architecture-level estimations relying on preliminary bitcell-level electrical simulations, which have been carried out by exploiting a macrospin-based Verilog-A compact model of DMTJ, along with a 65 nm cryogenic-aware CMOS technology. Compared to conventional six-transistor static random access memory (6T-SRAM), DMTJ-based STT-MRAM proves to be faster under read access and less energy-hungry under both read/write accesses for medium to large memory sizes. Quantitatively, compared to its 6T-SRAM counterpart, a 2 MB DMTJ-based STT-MRAM operating at 77 K improves read access time by 28% and energy consumption by 52% and 38% for read and write operations, respectively. This is achieved while providing considerably lower leakage power (-98%) and a smaller on-chip area (by about 3X), at the only cost of worsened write access time."
   # first author
   # corresponding author journal
@@ -1114,6 +1195,8 @@ DNA reads with 15% error rate, compared to state-of-the-art DNA classification t
   doi: 10.3390/electronics10151756
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q2"
+  impact_factor: "2.690"
   abstract: "Spin-transfer torque magnetic tunnel junction (STT-MTJ) based on double-barrier magnetic tunnel junction (DMTJ) has shown promising characteristics to define low-power non-volatile memories. This, along with the combination of tunnel FET (TFET) technology, could enable the design of ultralow-power/ultralow-energy STT magnetic RAMs (STT-MRAMs) for future Internet of Things (IoT) applications. This paper presents the comparison between FinFET- and TFET-based STT-MRAM bitcells operating at ultralow voltages. Our study is performed at the bitcell level by considering a DMTJ with two reference layers and exploiting either FinFET or TFET devices as cell selectors. Although ultralow-voltage operation occurs at the expense of reduced reading voltage sensing margins, simulations results show that TFET-based solutions are more resilient to process variations and can operate at ultralow voltages (<0.5 V), while showing energy savings of 50% and faster write switching of 60%."
   # first author
 
@@ -1127,6 +1210,8 @@ DNA reads with 15% error rate, compared to state-of-the-art DNA classification t
   doi: 10.1109/LMAG.2021.3118562
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q3"
+  impact_factor: "1.520"
   abstract: "This letter demonstrates how to perform logic operations on the data stored in magnetic tunnel junction (MTJ) devices within a memory array, without any intermediate electronic circuitry. The basic structure consists of one MTJ, exhibiting voltage-controlled magnetic anisotropy, in series connection with a MOSFET access device. The material implication and not logic operations can be performed without any external magnetic field by supplying a proper bias voltage to the circuit structure. This innovative solution enables higher energy-delay efficiency and better integration density than conventional CMOS-based computational architectures."
 
 - title: "Exploiting STT-MRAMs for Cryogenic Non-Volatile Cache Applications"
@@ -1139,6 +1224,8 @@ DNA reads with 15% error rate, compared to state-of-the-art DNA classification t
   doi: 10.1109/TNANO.2021.3049694
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q2"
+  impact_factor: "2.967"
   abstract: "This paper evaluates the potential of spin-transfer torque magnetic random-access memories (STT-MRAMs) operating at cryogenic temperatures. Our study was carried out at both circuit and architecture levels by exploiting experimental magnetic tunnel junction (MTJ) data and a CMOS technology that was fully characterized down to 77K. As a main result of our analysis, we show that for medium to large sized cache architectures, STT-MRAMs outperform their six-transistor static random access memory (6T-SRAM) counterparts at 77K in terms of both dynamic and static (leakage) power as well as read access latency, only underperforming in terms of write latency. For an 8 MB STT-MRAM cache, the read latency is improved by 2× along with a reduction of 45% and 30% in read and write energy, respectively, as compared to an SRAM implementation."
   # first author
   # corresponding author journal
@@ -1154,6 +1241,8 @@ DNA reads with 15% error rate, compared to state-of-the-art DNA classification t
   doi: 10.1016/j.vlsi.2020.01.002
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q3"
+  impact_factor: "1.211"
   abstract: "This paper explores non-volatile cache memories implemented by spin-transfer torque magnetic random access memories (STT-MRAMs) based on state-of-the-art perpendicular magnetic tunnel junctions (MTJs) and FinFETs. The use of double-barrier MTJs with two reference layers (DMTJs) is benchmarked against solutions relying on single-barrier MTJs (SMTJs) at different technology nodes (from 28-nm down to 20-nm). Our study is carried out through a cross-layer simulation platform, starting from the device- up to the system-level. Our results point out that, thanks to the reduced switching currents, DMTJ-based STT-MRAMs allow decreasing write access time of about 63% as compared to their SMTJ-based counterparts. This is achieved while assuring reduced energy consumption under both write (−42%) and read (−28%) accesses, lower area occupancy (−40%) and smaller leakage power (−25%), at the only cost of worsened read access time. This makes DMTJ-based STT-MRAM a promising candidate to replace conventional semiconductor-based cache memory for the next-generation of low-power microprocessors with on-chip non-volatility."
   # first author
 
@@ -1183,6 +1272,8 @@ DNA reads with 15% error rate, compared to state-of-the-art DNA classification t
   doi: 10.1016/j.mee.2019.111009
   #arxiv: XXXX.13080
   type_J: journal
+  quartile: "Q2"
+  impact_factor: "2.305"
   abstract: "This paper deals with the technology scalability of spin-transfer torque magnetic RAMs (STT-MRAMs) based on nanoscaled perpendicular magnetic tunnel junctions (MTJs) and FinFET technology. Our study was performed at different levels of abstraction, from device- up to architecture-level passing through a circuit-level analysis for the single memory bitcell. Simulation results obtained for a 512 KB cache memory show that scaling from the 28-nm down to the 20-nm technology node leads to reduced write latency (−20%) and lower energy consumption under both write (−36%) and read (−29%) accesses, while also ensuring an almost doubled integration density. This occurs at the expense of slightly reduced sensing margins and higher read latency (+5%), and of a degradation in the data retention capability owing to the reduced MTJ thermal stability."
   # first author
   # corresponding author journal
