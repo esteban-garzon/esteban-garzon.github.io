@@ -1,0 +1,102 @@
+# Tapeouts: one entry per fabricated chip, newest first.
+#
+# Read by the /tapeouts/ page, by project pages (entries with `project:`), by the
+# home-page counter, and by the CV (scripts/sync_from_website.py in the CV folder).
+#
+# Shared fields (website + CV)
+#   year        "2026" or "2021–2022"
+#   chip        chip name (optional)
+#   macro       macro name (optional)
+#   technology  e.g. "TSMC 65nm"
+#   project     e.g. "PIMAT": adds "Developed within the PIMAT project" (linked)
+#               and shows the card on that project's page too
+#   intro       list of lines shown first (where it was designed, partners); HTML allowed
+#   role        your role; HTML allowed
+#
+# Website only
+#   title        card heading
+#   image        file in images/chipspic/
+#   image_size   sm | md (leave out for full width)
+#   image_alt    alt text (default: "Die micrograph / layout of the fabricated chip")
+#   description  long description; HTML allowed
+#   publications list of DOIs; each is looked up in publist.yml and printed as a citation
+#
+# CV only (ignored by the website)
+#   cv_title     title in the CV table
+#   integration  "digital-on-top" / "analog-on-top"
+#   summary      one-line description for the CV
+#   cv: false    hide from the CV
+
+- year: "2026"
+  title: "Content-Addressable Memory in 130nm"
+  chip: XPCAM
+  technology: 130nm CMOS
+  project: PIMAT
+  intro:
+    - 'Joint collaboration with <a href="https://www.usfq.edu.ec/" target="_blank">Universidad San Francisco de Quito (USFQ)</a>, Ecuador'
+  role: "Conceptualization, guidance and supervision, along with Prof. Eduardo Holguin (USFQ Team)"
+  image: layout-chip-xpcam.png
+  image_size: md
+  image_alt: "Layout of the first PIMAT test chip in 130nm CMOS"
+  description: >-
+    This is the first chip of the PIMAT project. The picture above shows the chip layout; the die micrograph will be added once the fabricated chips are available.
+    Special recognition goes to the undergraduate students of the Ecuadorian team at USFQ for their great effort in this chip.
+  cv_title: "XPCAM (Content-Addressable Memory)"
+  summary: "first test chip of the PIMAT project, designed with undergraduate students of the USFQ team"
+
+- year: "2021–2022"
+  title: "HD-CAM Memory Macro in 65nm"
+  chip: LEO-II
+  macro: HD-CAM
+  technology: TSMC 65nm
+  intro:
+    - 'Full design at <a href="https://enicslabs.com/" target="_blank">Emerging Nanoscaled Circuits and Systems (EnICS)</a> Laboratories, Bar-Ilan University, Israel'
+  role: "Theoretical functional verification by means of simulations, and support in the design and experimental measurements of the memory Macro"
+  image: LEO2_HDCAM.png
+  description: >-
+    A novel Hamming distance tolerant CAM (HD-CAM) for energy-efficient in-memory approximate matching applications. The fabricated HD-CAM macro presents high F1-score and AOC values during approximate match operations.
+  publications:
+    - 10.1109/JSSC.2025.3529715
+    - 10.1109/TBCAS.2024.3449788
+    - 10.1109/TCSII.2023.3286257
+    - 10.1109/ACCESS.2022.3158305
+    - 10.1109/LSSC.2024.3362891
+  cv_title: "HD-CAM (Macro) | LEO-II (SoC)"
+  integration: digital-on-top
+  summary: "approximate HD-CAM for energy-efficient in-memory matching"
+
+- year: "2022"
+  title: "Fully-Integrated Temperature Sensor in 180nm"
+  technology: TSMC 180nm
+  intro:
+    - "Full design at Department of Computer Engineering, Modeling, Electronics and Systems, University of Calabria, Rende, Italy"
+  role: 'Support in layout design and experimental measurements of the test chip. Design led by Dr. <a href="https://scholar.google.com/citations?user=OyphmfMAAAAJ&hl=en&oi=ao" target="_blank">Benjamin Zambrano</a>'
+  image: TempSensor.png
+  image_size: sm
+  description: >-
+    Fully-integrated, ultralow-power, ring oscillator-based CMOS temperature sensor for energy-constrained, low-cost applications (e.g., Internet-of-Things).
+  publications:
+    - 10.1109/TCSII.2021.3112812
+  cv_title: "Fully-Integrated Temperature Sensor"
+  integration: analog-on-top
+  summary: "ultralow-power ring-oscillator-based CMOS temperature sensor for low-cost constrained systems"
+
+- year: "2020"
+  title: "RISC-V-based Research Platform in 65nm"
+  chip: LEO-I
+  technology: TSMC 65nm
+  intro:
+    - 'Joint design with <a href="https://enicslabs.com/" target="_blank">Emerging Nanoscaled Circuits and Systems (EnICS)</a> Laboratories, Bar-Ilan University, Israel'
+  role: "Backend designer (entire SoC integration)"
+  image: LEO1_SoC.png
+  description: >-
+    A novel platform for bringing a project from the concept to the tapeout stage in a short
+    amount of time. An open-source and extendable RISC-V architecture is exploited to build a small area
+    footprint core. This leads the research platform to be flexible in terms of design integration, while also
+    allowing fast design cycles of research chips.
+    Note that, from the SoC layout picture at the top, the research modules (RM) labels over some layout areas correspond to different analog/digital designs from different research groups.
+  publications:
+    - 10.1109/ISCAS48785.2022.9937866
+  cv_title: "LEO-I (SoC)"
+  integration: digital-on-top
+  summary: "open-source and extendable RISC-V-based rapid-cycle research platform"

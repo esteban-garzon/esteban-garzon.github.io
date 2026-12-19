@@ -1,0 +1,51 @@
+{%- comment -%}
+  One tapeout card.
+  Params: tapeout (required) — an item from _data/tapeouts.yml
+  Output is deliberately un-indented: this include is used inside Markdown
+  pages, where four leading spaces would become a code block.
+{%- endcomment -%}
+{%- assign t = include.tapeout -%}
+<div class="chip-card">
+{%- if t.image %}
+<img src="{{ site.url }}{{ site.baseurl }}/images/chipspic/{{ t.image }}" class="chip-shot{% if t.image_size %} chip-shot--{{ t.image_size }}{% endif %}" alt="{{ t.image_alt | default: 'Die micrograph / layout of the fabricated chip' }}" loading="lazy" />
+{%- endif %}
+
+<span class="chip-year">Tapeout · {{ t.year }}</span>
+<h4 class="chip-title">{{ t.title }}</h4>
+<ul>
+{%- if t.project %}
+<li>Developed within the <a href="{{ site.baseurl }}/proj-{{ t.project | downcase }}/">{{ t.project }}</a> project</li>
+{%- endif %}
+{%- for line in t.intro %}
+<li>{{ line }}</li>
+{%- endfor %}
+{%- if t.chip %}
+<li><strong>Chip Name:</strong> {{ t.chip }}</li>
+{%- endif %}
+{%- if t.technology %}
+<li><strong>Technology:</strong> {{ t.technology }}</li>
+{%- endif %}
+{%- if t.macro %}
+<li><strong>Macro Name:</strong> {{ t.macro }}</li>
+{%- endif %}
+{%- if t.role %}
+<li><strong>Role:</strong> {{ t.role }}</li>
+{%- endif %}
+{%- if t.description %}
+<li><strong>Description:</strong> {{ t.description }}</li>
+{%- endif %}
+{%- if t.publications.size > 0 %}
+<li>
+<strong>Main related publication/s as main author or co-author:</strong>
+<ul>
+{%- for doi in t.publications %}
+{%- assign pub = site.data.publist | where: "doi", doi | first %}
+{%- if pub %}
+<li>{{ pub.authors }}, "{{ pub.title }}", {{ pub.display | strip_html }}, {{ pub.year }}. (<a href="http://dx.doi.org/{{ pub.doi }}" target="_blank">link</a>)</li>
+{%- endif %}
+{%- endfor %}
+</ul>
+</li>
+{%- endif %}
+</ul>
+</div>

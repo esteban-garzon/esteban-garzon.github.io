@@ -72,9 +72,8 @@ full_width: true
       <span class="stat-tile__label">Talks &amp; Seminars</span>
     </li>
     <li class="stat-tile">
-      {%- comment -%} One tapeout per chip card on /tapeouts/. {%- endcomment -%}
-      {%- assign tapeouts_page = site.pages | where: "permalink", "/tapeouts/" | first -%}
-      {%- assign tapeout_count = tapeouts_page.content | split: 'class="chip-card"' | size | minus: 1 -%}
+      {%- comment -%} One tapeout per entry in _data/tapeouts.yml. {%- endcomment -%}
+      {%- assign tapeout_count = site.data.tapeouts.size -%}
       <span class="stat-tile__value">{{ tapeout_count }}</span>
       <span class="stat-tile__label">Silicon Tapeouts</span>
     </li>
