@@ -1,0 +1,8 @@
+@inproceedings{garzon2027inmram,
+  title={{inMRAM: MRAM-based Associative Memory for In-Memory Computing in Data-Intensive Workloads}},
+  author={Garzón, Esteban and Lanuzza, Marco},
+  booktitle={2027 IEEE Latin American Symposium on Circuits and Systems (LASCAS)},
+  year={2027},
+  organization={IEEE},
+  doi={}
+}
