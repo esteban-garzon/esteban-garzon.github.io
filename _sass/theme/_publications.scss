@@ -130,6 +130,51 @@ $pub-badges: (
   align-items: center;
 }
 
+// --- Recognition tags (Best Paper Award, Invited, ...) -------------------
+// Floated to the card's top-right; the title wraps around them.
+
+// A coloured left edge makes these cards stand out while scrolling.
+.pub--award   { border-left: 3px solid var(--tag-award-border); }
+.pub--invited { border-left: 3px solid var(--tag-invited-border); }
+
+.pub__tags {
+  float: right;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+  max-width: 50%;
+  margin: 2px 0 var(--space-1) var(--space-3);
+}
+
+.pub-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.pub-tag--award {
+  background: var(--tag-award-bg);
+  border-color: var(--tag-award-border);
+  color: var(--tag-award-text);
+}
+
+.pub-tag--invited {
+  background: var(--tag-invited-bg);
+  border-color: var(--tag-invited-border);
+  color: var(--tag-invited-text);
+}
+
 // --- Collapsible abstract / BibTeX ---------------------------------------
 
 .pub__panel {
@@ -293,4 +338,12 @@ $pub-badges: (
   }
 
   .pub-search { width: 100%; }
+
+  // On phones the tags sit on their own line above the title.
+  .pub__tags {
+    float: none;
+    justify-content: flex-start;
+    max-width: none;
+    margin: 0 0 var(--space-2);
+  }
 }

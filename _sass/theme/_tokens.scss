@@ -58,6 +58,14 @@
   --badge-abstract:#03707a;
   --badge-project: #4a5568;
 
+  // Recognition tags on publication cards (Best Paper Award, Invited, ...)
+  --tag-award-bg:      #fdf3e6;
+  --tag-award-border:  #c8791a;
+  --tag-award-text:    #8a510c;  // 5.9:1 on its background
+  --tag-invited-bg:    #eef0fb;
+  --tag-invited-border:#6f78cf;
+  --tag-invited-text:  #3a429c;  // 7.6:1 on its background
+
   // Geometry
   --radius-sm:  4px;
   --radius:     8px;
@@ -132,4 +140,11 @@
   --badge-bib:     #22872a;
   --badge-abstract:#087a84;
   --badge-project: #5d6b80;
+
+  --tag-award-bg:      #2a2114;
+  --tag-award-border:  #e0932f;
+  --tag-award-text:    #f0b25e;
+  --tag-invited-bg:    #1f2440;
+  --tag-invited-border:#7b83d6;
+  --tag-invited-text:  #b3b9f5;
 }

@@ -1,6 +1,8 @@
 {%- comment -%}
   A single publication entry.
   Params: publi (required) — an item from _data/publist.yml
+  Optional publi.tags (e.g. ["Best Paper Award"], ["Invited"]) are shown as
+  badges in the card's top-right corner; the CV sync reads the same field.
   Output is deliberately un-indented: this include is used inside Markdown
   pages, where four leading spaces would become a code block.
 {%- endcomment -%}
@@ -19,12 +21,31 @@
 {%- elsif publi.type_B -%}{%- assign pubtype = "book" -%}
 {%- else -%}{%- assign pubtype = "other" -%}{%- endif -%}
 
-{%- capture searchtext %}{{ publi.title }} {{ publi.authors | strip_html }} {{ publi.display | strip_html }} {{ publi.year }}{% endcapture -%}
-<li class="pub{% unless publi.image %} pub--no-thumb{% endunless %}" data-type="{{ pubtype }}" data-year="{{ publi.year }}" data-search="{{ searchtext | strip_newlines | downcase | escape }}">
+{%- assign highlight = "" -%}
+{%- for tag in publi.tags -%}
+{%- assign tagdown = tag | downcase -%}
+{%- if tagdown contains "award" or tagdown contains "finalist" or tagdown contains "nomin" -%}{%- assign highlight = " pub--award" -%}
+{%- elsif tagdown contains "invited" and highlight == "" -%}{%- assign highlight = " pub--invited" -%}
+{%- endif -%}
+{%- endfor -%}
+
+{%- capture searchtext %}{{ publi.title }} {{ publi.authors | strip_html }} {{ publi.display | strip_html }} {{ publi.year }}{% for tag in publi.tags %} {{ tag }}{% endfor %}{% endcapture -%}
+<li class="pub{% unless publi.image %} pub--no-thumb{% endunless %}{{ highlight }}" data-type="{{ pubtype }}" data-year="{{ publi.year }}" data-search="{{ searchtext | strip_newlines | downcase | escape }}">
 {%- if publi.image %}
 <img class="pub__thumb" src="{{ site.url }}{{ site.baseurl }}/images/pubpic/{{ publi.image }}" alt="Figure from &quot;{{ publi.title | escape }}&quot;" loading="lazy" />
 {%- endif %}
 <div class="pub__body">
+{%- if publi.tags.size > 0 %}
+<div class="pub__tags">
+{%- for tag in publi.tags -%}
+{%- assign tagdown = tag | downcase -%}
+{%- if tagdown contains "award" or tagdown contains "finalist" or tagdown contains "nomin" %}<span class="pub-tag pub-tag--award"><i class="fa fa-trophy" aria-hidden="true"></i> {{ tag }}</span>
+{%- elsif tagdown contains "invited" %}<span class="pub-tag pub-tag--invited"><i class="fa fa-star" aria-hidden="true"></i> {{ tag }}</span>
+{%- else %}<span class="pub-tag">{{ tag }}</span>
+{%- endif -%}
+{%- endfor %}
+</div>
+{%- endif %}
 <span class="pub__title">{{ publi.title }}</span>
 <span class="pub__authors">{{ publi.authors }}</span>
 <span class="pub__venue">{{ publi.display }}{% if publi.year %}, {{ publi.year }}{% endif %}</span>

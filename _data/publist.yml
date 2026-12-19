@@ -63,7 +63,8 @@ to +85 ◦C), with a best-case TC of 89.4 ppm/◦C. These results establish the 
 the most compact and energy-efficient silicon-proven nanoampere references reported to date."
 # project: "PIMAT"
 
-- title: "Reliability and Assessment of an MRAM-based Non-Volatile Precharge-Free Ternary CAM for Real-Time Edge Inference (BEST PAPER AWARD)"
+- title: "Reliability and Assessment of an MRAM-based Non-Volatile Precharge-Free Ternary CAM for Real-Time Edge Inference"
+  tags: ["Best Paper Award"]
   authors: O. Caisaluisa, F. Seiler, L.M. Procel, M. Lanuzza, A. Quotb, N. TaheriNejad, <span class="author-me">E. Garzón</span>
   #pdf: 2024-SSCL-OCCAM
   url: 2026-CCMCC-edge
@@ -147,7 +148,8 @@ energy required by a processor-centric unit."
   #pdf: 2024-IEEEAccess-ViRAL
   url: 2026-SPIE-IMAP
   image: 2026-SPIE-IMAP-image.png
-  display: "<b>Spintronics and Nanomagnetism Conference - SPIE Photonics Europe (INVITED)</b>"
+  display: "<b>Spintronics and Nanomagnetism Conference - SPIE Photonics Europe</b>"
+  tags: ["Invited"]
   year: 2026
   doi: 10.1117/12.3096945
   #arxiv: XXXX.13080
