@@ -27,7 +27,7 @@
 #   summary      one-line description for the CV
 #   cv: false    hide from the CV
 
-- year: "2027"
+- year: "2026–2027"
   title: "RRAM/CMOS In-Memory Computing Macros in 130nm"
   chip: RERGON
   macro: RERGON-AM
@@ -41,7 +41,7 @@
   cv_title: "RERGON-AM (Macro) | RERGON (SoC)"
   summary: "two RRAM/CMOS in-memory computing macros with their digital controller"
 
-- year: "2026"
+- year: "2026–2027"
   title: "Content-Addressable Memory in 130nm"
   chip: XPCAM
   technology: 130nm CMOS
