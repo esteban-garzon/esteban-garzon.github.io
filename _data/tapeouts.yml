@@ -27,6 +27,20 @@
 #   summary      one-line description for the CV
 #   cv: false    hide from the CV
 
+- year: "2027"
+  title: "RRAM/CMOS In-Memory Computing Macros in 130nm"
+  chip: RERGON
+  macro: RERGON-AM
+  technology: IHP SG13G2 130nm with RRAM (MEMRES) module
+  intro:
+    - 'Joint design with <a href="https://enicslabs.com/" target="_blank">Emerging Nanoscaled Circuits and Systems (EnICS)</a> Laboratories, Bar-Ilan University, Israel'
+  role: "In charge of two RRAM/CMOS in-memory computing macros and their digital controller. Backend integration done at EnICS Labs"
+  description: >-
+    Test chip featuring two RRAM/CMOS in-memory computing macros and their digital controller.
+    Pictures of the layout and die micrograph will be added once available.
+  cv_title: "RERGON-AM (Macro) | RERGON (SoC)"
+  summary: "two RRAM/CMOS in-memory computing macros with their digital controller"
+
 - year: "2026"
   title: "Content-Addressable Memory in 130nm"
   chip: XPCAM
