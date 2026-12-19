@@ -44,7 +44,7 @@ the Department of Information Engineering, University of Pisa, Italy. These stay
 conference city, are plotted on the [travel map]({{ site.baseurl }}/travel-map/).
 
 E. Garzón was an IEEE graduate student member from 2016, became an IEEE member in 2022, and
-IEEE Senior Member in 2024. He has authored/coauthored more than 70 scientific papers in international
+IEEE Senior Member in 2024. He has authored/coauthored more than 75 scientific papers in international
 peer-reviewed journals and conferences, and has participated in several IC tapeouts. His research interests
 include domain-specific hardware accelerators, electronics/spintronics, embedded memories, and standard
 and emerging technologies for logic & memory, and low-power applications. He has received several awards,
