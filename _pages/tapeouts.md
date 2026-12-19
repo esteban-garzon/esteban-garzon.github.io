@@ -20,7 +20,7 @@ permalink: /tapeouts/
     <li>Joint collaboration with <a href="https://www.usfq.edu.ec/" target="_blank">Universidad San Francisco de Quito (USFQ)</a>, Ecuador</li>
     <li><strong>Chip Name:</strong> XPCAM</li>
     <li><strong>Technology:</strong> 130nm CMOS</li>
-    <li><strong>Role:</strong> Guidance and Supervision along with Prof. Eduardo Holguin (USFQ Team)</li>
+    <li><strong>Role:</strong> Conceptualization, guidance and supervision, along with Prof. Eduardo Holguin (USFQ Team)</li>
     <li>
       <strong>Description:</strong> This is the first chip of the PIMAT project. The picture above shows the chip layout; the die micrograph will be added once the fabricated chips are available.
       Special recognition goes to the undergraduate students of the Ecuadorian team at USFQ for their great effort in this chip.
