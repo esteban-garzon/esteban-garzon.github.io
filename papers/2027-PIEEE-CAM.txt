@@ -1,0 +1,10 @@
+@article{garzon2027cam,
+  title={{Content-Addressable Memories for Data-Intensive Applications: Current Trends and Future Perspectives}},
+  author={Garzón, Esteban and Strangio, Sebastiano and Liu, Liu and Teman, Adam and Yavits, Leonid and Hu, Xiaobo Sharon and Lanuzza, Marco},
+  journal={Proceedings of the IEEE},
+  year={2027},
+  volume={},
+  number={},
+  pages={},
+  doi={}
+}

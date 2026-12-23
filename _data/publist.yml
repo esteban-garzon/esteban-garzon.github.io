@@ -17,6 +17,7 @@
   #doi:
   #arxiv:
   type_C: conference
+  project: "PIMAT"
 
 - title: "CiC-BCNN: A 65nm Compute-in-CAM-Based Binary CNN Accelerator for Image Classification"
   authors: Y. Harary, E. Rechef, <span class="author-me">E. Garzón</span>, L. Yavits
