@@ -1,18 +1,20 @@
 - title: "Content-Addressable Memories for Data-Intensive Applications: Current Trends and Future Perspectives"
   authors: <span class="author-me">E. Garzón</span>, S. Strangio, L. Liu, A. Teman, L. Yavits, X. S. Hu, M. Lanuzza
   url: 2027-PIEEE-CAM
+  image: 2027-PIEEE-CAM-image.png
   display: <b>Accepted for publication in Proceedings of the IEEE</b>
   year: 2027
   doi: 10.1109/JPROC.2026.3768232
   #arxiv:
   type_J: journal
   quartile: "Q1"
-  impact_factor: "25.9"
+  impact_factor: "30.9"
   project: "PIMAT"
 
 - title: "inMRAM: MRAM-based Associative Memory for In-Memory Computing in Data-Intensive Workloads"
   authors: <span class="author-me">E. Garzón</span>, M. Lanuzza
   url: 2027-LASCAS-inMRAM
+  image: 2027-LASCAS-inMRAM-image.png
   display: "<b>To be presented at IEEE Latin American Symposium on Circuits and Systems (LASCAS)</b>"
   tags: ["Invited"]
   year: 2027
